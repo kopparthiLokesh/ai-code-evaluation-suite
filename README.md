@@ -1,7 +1,6 @@
 # AI Code Evaluation Suite
 
-<<<<<<< HEAD
-AI Code Evaluation Suite is an open-source developer tool for testing,
+I Code Evaluation Suite is an open-source developer tool for testing,
 explaining, and improving human- and AI-generated Python. Choose a task, submit
 source code, and receive a deterministic report backed by visible and hidden
 tests. Submitted code runs in a disposable, network-disabled Docker container;
