@@ -1,6 +1,7 @@
 # AI Code Evaluation Suite
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bf4fd2da-c3b6-418c-8cdd-6512e9960fff" />
+<img width="1895" height="860" alt="Screenshot (1064)" src="https://github.com/user-attachments/assets/4b9078c1-8a98-430a-8160-d6b31b75ddcd" />
+
 
 A web-based platform for evaluating Python code submissions against visible and hidden test cases. The project demonstrates automated code evaluation, test-driven problem solving, and structured evaluation results through a web interface.
 
